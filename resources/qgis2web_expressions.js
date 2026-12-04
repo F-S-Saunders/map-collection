@@ -766,7 +766,7 @@ function fnc_project_color(values, context) {
 
 
 
-function exp_MapCollectionOneInchNewPopularEdition_2rule0_eval_expression(context) {
+function exp_OneInchNewPopularEdition_2rule0_eval_expression(context) {
     // Owned = 'Yes'
 
     var feature = context.feature;
@@ -779,7 +779,7 @@ function exp_MapCollectionOneInchNewPopularEdition_2rule0_eval_expression(contex
 }
 
 
-function exp_MapCollectionOneInchNewPopularEdition_2rule1_eval_expression(context) {
+function exp_OneInchNewPopularEdition_2rule1_eval_expression(context) {
     // Owned = 'No'
 
     var feature = context.feature;
@@ -792,7 +792,7 @@ function exp_MapCollectionOneInchNewPopularEdition_2rule1_eval_expression(contex
 }
 
 
-function exp_MapCollectiongprkOneInchSeventhSeries_3rule0_eval_expression(context) {
+function exp_OneInchSeventhSeries_3rule0_eval_expression(context) {
     // Owned = 'Yes'
 
     var feature = context.feature;
@@ -805,7 +805,7 @@ function exp_MapCollectiongprkOneInchSeventhSeries_3rule0_eval_expression(contex
 }
 
 
-function exp_MapCollectiongprkOneInchSeventhSeries_3rule1_eval_expression(context) {
+function exp_OneInchSeventhSeries_3rule1_eval_expression(context) {
     // Owned = 'No'
 
     var feature = context.feature;
@@ -818,33 +818,7 @@ function exp_MapCollectiongprkOneInchSeventhSeries_3rule1_eval_expression(contex
 }
 
 
-function exp_MapCollectionOneInchPopularEditionScotland_4rule0_eval_expression(context) {
-    // 
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return null;
-    } else {
-        return null;
-    }
-}
-
-
-function exp_MapCollectionOneInchPopularEditionScotland_4rule1_eval_expression(context) {
-    // Owned = 'No'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (feature.get('Owned')  == 'No');
-    } else {
-        return (feature.get('Owned')  == 'No');
-    }
-}
-
-
-function exp_MapCollectionppkgLandranger_15rule0_eval_expression(context) {
+function exp_OneInchPopularEditionScotland_4rule0_eval_expression(context) {
     // Owned = 'Yes'
 
     var feature = context.feature;
@@ -857,7 +831,7 @@ function exp_MapCollectionppkgLandranger_15rule0_eval_expression(context) {
 }
 
 
-function exp_MapCollectionppkgLandranger_15rule1_eval_expression(context) {
+function exp_OneInchPopularEditionScotland_4rule1_eval_expression(context) {
     // Owned = 'No'
 
     var feature = context.feature;
@@ -870,7 +844,7 @@ function exp_MapCollectionppkgLandranger_15rule1_eval_expression(context) {
 }
 
 
-function exp_MapCollectionProvisional_16rule0_eval_expression(context) {
+function exp_Landranger_15rule0_eval_expression(context) {
     // Owned = 'Yes'
 
     var feature = context.feature;
@@ -883,7 +857,33 @@ function exp_MapCollectionProvisional_16rule0_eval_expression(context) {
 }
 
 
-function exp_MapCollectionProvisional_16rule1_eval_expression(context) {
+function exp_Landranger_15rule1_eval_expression(context) {
+    // Owned = 'No'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('Owned')  == 'No');
+    } else {
+        return (feature.get('Owned')  == 'No');
+    }
+}
+
+
+function exp_Provisional_16rule0_eval_expression(context) {
+    // Owned = 'Yes'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('Owned')  == 'Yes');
+    } else {
+        return (feature.get('Owned')  == 'Yes');
+    }
+}
+
+
+function exp_Provisional_16rule1_eval_expression(context) {
     // Owned = 'No'
 
     var feature = context.feature;
