@@ -11,9 +11,10 @@
         <link rel="stylesheet" href="css/qgis2web.css">
         <link rel="stylesheet" href="css/fontawesome-all.min.css">
         <link rel="stylesheet" href="css/leaflet.photon.css">
+        <link rel="stylesheet" href="./custom_code/custom.css">
         <style>
         #map {
-            width: 713px;
+            width: 833px;
             height: 665px;
         }
         </style>
@@ -34,16 +35,37 @@
         <script src="js/labels.js"></script>
         <script src="js/leaflet.photon.js"></script>
         <script src="data/ne_10m_admin_0_countries_0.js"></script>
-        <script src="data/Landranger_Webmapcollectionppkg__landranger_1.js"></script>
-        <script src="data/MapCollectionOSI_Discovery_2.js"></script>
-        <script src="data/MapCollectionProvisional_3.js"></script>
-        <script src="data/MapCollectionOneInchNewPopularEdition_4.js"></script>
-        <script src="data/MapCollectiongprkOneInchSeventhSeries_5.js"></script>
-        <script src="data/MapCollectionOneInchPopularEditionScotland_6.js"></script>
+        <script src="data/MapCollectionOneInchNewPopularEdition_2.js"></script>
+        <script src="data/MapCollectiongprkOneInchSeventhSeries_3.js"></script>
+        <script src="data/MapCollectionOneInchPopularEditionScotland_4.js"></script>
+        <script src="data/HalfInch_5.js"></script>
+        <script src="data/Routemaster_6.js"></script>
+        <script src="data/Tour_7.js"></script>
+        <script src="data/Travelmaster_8.js"></script>
+        <script src="data/Explorer_9.js"></script>
+        <script src="data/QuarterInchMapofGreatBritain_10.js"></script>
+        <script src="data/125000_Provisional_Edition_11.js"></script>
+        <script src="data/Fifth_Relief_Edition_12.js"></script>
+        <script src="data/Extraordinary_Map_Popular_Edition_13.js"></script>
+        <script src="data/SpecialSheetsTouristMaps_14.js"></script>
+        <script src="data/MapCollectionppkgLandranger_15.js"></script>
+        <script src="data/MapCollectionProvisional_16.js"></script>
+        <script src="data/Touring_17.js"></script>
+        <script src="data/Outdoor_Leisure_19721983_18.js"></script>
+        <script src="data/Outdoor_Leisure_19841991_19.js"></script>
+        <script src="data/Outdoor_Leisure_19921998_20.js"></script>
+        <script src="data/Archeological_Historical_21.js"></script>
+        <script src="data/Pathfinder_22.js"></script>
+        <script src="data/RoadMap_23.js"></script>
+        <script src="data/MapCollectionOSI_Discovery_24.js"></script>
+        <script src="data/OSI_Holiday_25.js"></script>
+        <script src="data/WalesTouristMap_26.js"></script>
+        <script src="data/Great_Treks_27.js"></script>
+        <script src="data/Trail_Map_28.js"></script>
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
-        }).fitBounds([[46.25706935146977,-16.17815101435461],[64.57809018907228,24.11538470282906]]);
+        }).fitBounds([[50.967097252625436,-13.924171470529641],[60.15555365484361,7.936570863565072]]);
         var hash = new L.Hash(map);
         map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
@@ -668,394 +690,20 @@
         });
         bounds_group.addLayer(layer_ne_10m_admin_0_countries_0);
         map.addLayer(layer_ne_10m_admin_0_countries_0);
-        function pop_Landranger_Webmapcollectionppkg__landranger_1(feature, layer) {
-            var popupContent = '<table>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['description'] !== null ? autolinker.link(String(feature.properties['description']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Issuer'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Issuer']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Series'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Series']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Format'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Format']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Medium'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Medium']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Year'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Year']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Edition'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Edition']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Title'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Purchase Location'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Purchase Location']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Purchase Date'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Purchase Date']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Purchase Price'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Purchase Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Marked Price'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Marked Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_ISBN'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_ISBN']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - LandrangerCollection_Notes'] !== null ? autolinker.link(String(feature.properties['Maps - LandrangerCollection_Notes']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                </table>';
-            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
-			layer.bindPopup(content, { maxHeight: 400 });
-        }
-        function style_Landranger_Webmapcollectionppkg__landranger_1_0(feature) {
-            var context = {
-                feature: feature,
-                variables: {}
-            };
-            // Start of if blocks and style check logic
-            if (exp_Landranger_Webmapcollectionppkg__landranger_1rule0_eval_expression(context)) {
-                  return {
-                pane: 'pane_Landranger_Webmapcollectionppkg__landranger_1',
-                opacity: 1,
-                color: 'rgba(209,0,116,0.6)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(209,0,116,0.30196078431372547)',
-                interactive: true,
-            };
-                }
-                else if (exp_Landranger_Webmapcollectionppkg__landranger_1rule1_eval_expression(context)) {
-                  return {
-                pane: 'pane_Landranger_Webmapcollectionppkg__landranger_1',
-                stroke: false, 
-                fillOpacity: 0,
-                interactive: true,
-            };
-                }
-            else {
-                return {fill: false, stroke: false};
-            }
-        }
-        map.createPane('pane_Landranger_Webmapcollectionppkg__landranger_1');
-        map.getPane('pane_Landranger_Webmapcollectionppkg__landranger_1').style.zIndex = 401;
-        map.getPane('pane_Landranger_Webmapcollectionppkg__landranger_1').style['mix-blend-mode'] = 'normal';
-        var layer_Landranger_Webmapcollectionppkg__landranger_1 = new L.geoJson(json_Landranger_Webmapcollectionppkg__landranger_1, {
-            attribution: '',
-            interactive: true,
-            dataVar: 'json_Landranger_Webmapcollectionppkg__landranger_1',
-            layerName: 'layer_Landranger_Webmapcollectionppkg__landranger_1',
-            pane: 'pane_Landranger_Webmapcollectionppkg__landranger_1',
-            onEachFeature: pop_Landranger_Webmapcollectionppkg__landranger_1,
-            style: style_Landranger_Webmapcollectionppkg__landranger_1_0,
+        map.createPane('pane_OSMStandard_1');
+        map.getPane('pane_OSMStandard_1').style.zIndex = 401;
+        var layer_OSMStandard_1 = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            pane: 'pane_OSMStandard_1',
+            opacity: 1.0,
+            attribution: '<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, CC-BY-SA</a>',
+            minZoom: 1,
+            maxZoom: 28,
+            minNativeZoom: 0,
+            maxNativeZoom: 19
         });
-        bounds_group.addLayer(layer_Landranger_Webmapcollectionppkg__landranger_1);
-        map.addLayer(layer_Landranger_Webmapcollectionppkg__landranger_1);
-        function pop_MapCollectionOSI_Discovery_2(feature, layer) {
-            var popupContent = '<table>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['id'] !== null ? autolinker.link(String(feature.properties['id']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['description'] !== null ? autolinker.link(String(feature.properties['description']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['timestamp'] !== null ? autolinker.link(String(feature.properties['timestamp']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['begin'] !== null ? autolinker.link(String(feature.properties['begin']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['end'] !== null ? autolinker.link(String(feature.properties['end']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['altitudeMode'] !== null ? autolinker.link(String(feature.properties['altitudeMode']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['tessellate'] !== null ? autolinker.link(String(feature.properties['tessellate']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['extrude'] !== null ? autolinker.link(String(feature.properties['extrude']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['visibility'] !== null ? autolinker.link(String(feature.properties['visibility']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['drawOrder'] !== null ? autolinker.link(String(feature.properties['drawOrder']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['icon'] !== null ? autolinker.link(String(feature.properties['icon']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Issuer'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Issuer']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Series'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Series']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Format'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Format']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Medium'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Medium']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Scale'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Scale']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Year'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Year']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Edition'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Edition']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Title'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Purchase Location'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Purchase Location']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Purchase Date'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Purchase Date']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Purchase Price'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Purchase Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Marked Price'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Marked Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_ISBN'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_ISBN']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Notes'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Notes']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                </table>';
-            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
-			layer.bindPopup(content, { maxHeight: 400 });
-        }
-        function style_MapCollectionOSI_Discovery_2_0(feature) {
-            var context = {
-                feature: feature,
-                variables: {}
-            };
-            // Start of if blocks and style check logic
-            if (exp_MapCollectionOSI_Discovery_2rule0_eval_expression(context)) {
-                  return {
-                pane: 'pane_MapCollectionOSI_Discovery_2',
-                opacity: 1,
-                color: 'rgba(15,8,213,0.6)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(15,8,213,0.30196078431372547)',
-                interactive: true,
-            };
-                }
-                else if (exp_MapCollectionOSI_Discovery_2rule1_eval_expression(context)) {
-                  return {
-                pane: 'pane_MapCollectionOSI_Discovery_2',
-                stroke: false, 
-                fillOpacity: 0,
-                interactive: true,
-            };
-                }
-            else {
-                return {fill: false, stroke: false};
-            }
-        }
-        map.createPane('pane_MapCollectionOSI_Discovery_2');
-        map.getPane('pane_MapCollectionOSI_Discovery_2').style.zIndex = 402;
-        map.getPane('pane_MapCollectionOSI_Discovery_2').style['mix-blend-mode'] = 'normal';
-        var layer_MapCollectionOSI_Discovery_2 = new L.geoJson(json_MapCollectionOSI_Discovery_2, {
-            attribution: '',
-            interactive: true,
-            dataVar: 'json_MapCollectionOSI_Discovery_2',
-            layerName: 'layer_MapCollectionOSI_Discovery_2',
-            pane: 'pane_MapCollectionOSI_Discovery_2',
-            onEachFeature: pop_MapCollectionOSI_Discovery_2,
-            style: style_MapCollectionOSI_Discovery_2_0,
-        });
-        bounds_group.addLayer(layer_MapCollectionOSI_Discovery_2);
-        map.addLayer(layer_MapCollectionOSI_Discovery_2);
-        function pop_MapCollectionProvisional_3(feature, layer) {
-            var popupContent = '<table>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['id'] !== null ? autolinker.link(String(feature.properties['id']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['description'] !== null ? autolinker.link(String(feature.properties['description']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['timestamp'] !== null ? autolinker.link(String(feature.properties['timestamp']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['begin'] !== null ? autolinker.link(String(feature.properties['begin']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['end'] !== null ? autolinker.link(String(feature.properties['end']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['altitudeMode'] !== null ? autolinker.link(String(feature.properties['altitudeMode']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['tessellate'] !== null ? autolinker.link(String(feature.properties['tessellate']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['extrude'] !== null ? autolinker.link(String(feature.properties['extrude']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['visibility'] !== null ? autolinker.link(String(feature.properties['visibility']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['drawOrder'] !== null ? autolinker.link(String(feature.properties['drawOrder']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['icon'] !== null ? autolinker.link(String(feature.properties['icon']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Issuer'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Issuer']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Series'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Series']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Format'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Format']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Medium'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Medium']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Scale'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Scale']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Year'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Year']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Edition'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Edition']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Title'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Purchase Location'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Purchase Location']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Purchase Date'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Purchase Date']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Purchase Price'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Purchase Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Marked Price'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Marked Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_ISBN'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_ISBN']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Notes'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Notes']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                </table>';
-            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
-			layer.bindPopup(content, { maxHeight: 400 });
-        }
-        function style_MapCollectionProvisional_3_0(feature) {
-            var context = {
-                feature: feature,
-                variables: {}
-            };
-            // Start of if blocks and style check logic
-            if (exp_MapCollectionProvisional_3rule0_eval_expression(context)) {
-                  return {
-                pane: 'pane_MapCollectionProvisional_3',
-                opacity: 1,
-                color: 'rgba(12,161,27,0.6)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(12,161,27,0.30196078431372547)',
-                interactive: true,
-            };
-                }
-                else if (exp_MapCollectionProvisional_3rule1_eval_expression(context)) {
-                  return {
-                pane: 'pane_MapCollectionProvisional_3',
-                stroke: false, 
-                fillOpacity: 0,
-                interactive: true,
-            };
-                }
-            else {
-                return {fill: false, stroke: false};
-            }
-        }
-        map.createPane('pane_MapCollectionProvisional_3');
-        map.getPane('pane_MapCollectionProvisional_3').style.zIndex = 403;
-        map.getPane('pane_MapCollectionProvisional_3').style['mix-blend-mode'] = 'normal';
-        var layer_MapCollectionProvisional_3 = new L.geoJson(json_MapCollectionProvisional_3, {
-            attribution: '',
-            interactive: true,
-            dataVar: 'json_MapCollectionProvisional_3',
-            layerName: 'layer_MapCollectionProvisional_3',
-            pane: 'pane_MapCollectionProvisional_3',
-            onEachFeature: pop_MapCollectionProvisional_3,
-            style: style_MapCollectionProvisional_3_0,
-        });
-        bounds_group.addLayer(layer_MapCollectionProvisional_3);
-        map.addLayer(layer_MapCollectionProvisional_3);
-        function pop_MapCollectionOneInchNewPopularEdition_4(feature, layer) {
+        layer_OSMStandard_1;
+        map.addLayer(layer_OSMStandard_1);
+        function pop_MapCollectionOneInchNewPopularEdition_2(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1148,15 +796,15 @@
 			});
 			layer.bindPopup(content, { maxHeight: 400 });
         }
-        function style_MapCollectionOneInchNewPopularEdition_4_0(feature) {
+        function style_MapCollectionOneInchNewPopularEdition_2_0(feature) {
             var context = {
                 feature: feature,
                 variables: {}
             };
             // Start of if blocks and style check logic
-            if (exp_MapCollectionOneInchNewPopularEdition_4rule0_eval_expression(context)) {
+            if (exp_MapCollectionOneInchNewPopularEdition_2rule0_eval_expression(context)) {
                   return {
-                pane: 'pane_MapCollectionOneInchNewPopularEdition_4',
+                pane: 'pane_MapCollectionOneInchNewPopularEdition_2',
                 opacity: 1,
                 color: 'rgba(255,0,0,0.6)',
                 dashArray: '',
@@ -1169,9 +817,9 @@
                 interactive: true,
             };
                 }
-                else if (exp_MapCollectionOneInchNewPopularEdition_4rule1_eval_expression(context)) {
+                else if (exp_MapCollectionOneInchNewPopularEdition_2rule1_eval_expression(context)) {
                   return {
-                pane: 'pane_MapCollectionOneInchNewPopularEdition_4',
+                pane: 'pane_MapCollectionOneInchNewPopularEdition_2',
                 stroke: false, 
                 fillOpacity: 0,
                 interactive: true,
@@ -1181,21 +829,21 @@
                 return {fill: false, stroke: false};
             }
         }
-        map.createPane('pane_MapCollectionOneInchNewPopularEdition_4');
-        map.getPane('pane_MapCollectionOneInchNewPopularEdition_4').style.zIndex = 404;
-        map.getPane('pane_MapCollectionOneInchNewPopularEdition_4').style['mix-blend-mode'] = 'normal';
-        var layer_MapCollectionOneInchNewPopularEdition_4 = new L.geoJson(json_MapCollectionOneInchNewPopularEdition_4, {
+        map.createPane('pane_MapCollectionOneInchNewPopularEdition_2');
+        map.getPane('pane_MapCollectionOneInchNewPopularEdition_2').style.zIndex = 402;
+        map.getPane('pane_MapCollectionOneInchNewPopularEdition_2').style['mix-blend-mode'] = 'normal';
+        var layer_MapCollectionOneInchNewPopularEdition_2 = new L.geoJson(json_MapCollectionOneInchNewPopularEdition_2, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_MapCollectionOneInchNewPopularEdition_4',
-            layerName: 'layer_MapCollectionOneInchNewPopularEdition_4',
-            pane: 'pane_MapCollectionOneInchNewPopularEdition_4',
-            onEachFeature: pop_MapCollectionOneInchNewPopularEdition_4,
-            style: style_MapCollectionOneInchNewPopularEdition_4_0,
+            dataVar: 'json_MapCollectionOneInchNewPopularEdition_2',
+            layerName: 'layer_MapCollectionOneInchNewPopularEdition_2',
+            pane: 'pane_MapCollectionOneInchNewPopularEdition_2',
+            onEachFeature: pop_MapCollectionOneInchNewPopularEdition_2,
+            style: style_MapCollectionOneInchNewPopularEdition_2_0,
         });
-        bounds_group.addLayer(layer_MapCollectionOneInchNewPopularEdition_4);
-        map.addLayer(layer_MapCollectionOneInchNewPopularEdition_4);
-        function pop_MapCollectiongprkOneInchSeventhSeries_5(feature, layer) {
+        bounds_group.addLayer(layer_MapCollectionOneInchNewPopularEdition_2);
+        map.addLayer(layer_MapCollectionOneInchNewPopularEdition_2);
+        function pop_MapCollectiongprkOneInchSeventhSeries_3(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1288,15 +936,15 @@
 			});
 			layer.bindPopup(content, { maxHeight: 400 });
         }
-        function style_MapCollectiongprkOneInchSeventhSeries_5_0(feature) {
+        function style_MapCollectiongprkOneInchSeventhSeries_3_0(feature) {
             var context = {
                 feature: feature,
                 variables: {}
             };
             // Start of if blocks and style check logic
-            if (exp_MapCollectiongprkOneInchSeventhSeries_5rule0_eval_expression(context)) {
+            if (exp_MapCollectiongprkOneInchSeventhSeries_3rule0_eval_expression(context)) {
                   return {
-                pane: 'pane_MapCollectiongprkOneInchSeventhSeries_5',
+                pane: 'pane_MapCollectiongprkOneInchSeventhSeries_3',
                 opacity: 1,
                 color: 'rgba(255,0,0,0.6)',
                 dashArray: '',
@@ -1309,9 +957,9 @@
                 interactive: true,
             };
                 }
-                else if (exp_MapCollectiongprkOneInchSeventhSeries_5rule1_eval_expression(context)) {
+                else if (exp_MapCollectiongprkOneInchSeventhSeries_3rule1_eval_expression(context)) {
                   return {
-                pane: 'pane_MapCollectiongprkOneInchSeventhSeries_5',
+                pane: 'pane_MapCollectiongprkOneInchSeventhSeries_3',
                 stroke: false, 
                 fillOpacity: 0,
                 interactive: true,
@@ -1321,21 +969,21 @@
                 return {fill: false, stroke: false};
             }
         }
-        map.createPane('pane_MapCollectiongprkOneInchSeventhSeries_5');
-        map.getPane('pane_MapCollectiongprkOneInchSeventhSeries_5').style.zIndex = 405;
-        map.getPane('pane_MapCollectiongprkOneInchSeventhSeries_5').style['mix-blend-mode'] = 'normal';
-        var layer_MapCollectiongprkOneInchSeventhSeries_5 = new L.geoJson(json_MapCollectiongprkOneInchSeventhSeries_5, {
+        map.createPane('pane_MapCollectiongprkOneInchSeventhSeries_3');
+        map.getPane('pane_MapCollectiongprkOneInchSeventhSeries_3').style.zIndex = 403;
+        map.getPane('pane_MapCollectiongprkOneInchSeventhSeries_3').style['mix-blend-mode'] = 'normal';
+        var layer_MapCollectiongprkOneInchSeventhSeries_3 = new L.geoJson(json_MapCollectiongprkOneInchSeventhSeries_3, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_MapCollectiongprkOneInchSeventhSeries_5',
-            layerName: 'layer_MapCollectiongprkOneInchSeventhSeries_5',
-            pane: 'pane_MapCollectiongprkOneInchSeventhSeries_5',
-            onEachFeature: pop_MapCollectiongprkOneInchSeventhSeries_5,
-            style: style_MapCollectiongprkOneInchSeventhSeries_5_0,
+            dataVar: 'json_MapCollectiongprkOneInchSeventhSeries_3',
+            layerName: 'layer_MapCollectiongprkOneInchSeventhSeries_3',
+            pane: 'pane_MapCollectiongprkOneInchSeventhSeries_3',
+            onEachFeature: pop_MapCollectiongprkOneInchSeventhSeries_3,
+            style: style_MapCollectiongprkOneInchSeventhSeries_3_0,
         });
-        bounds_group.addLayer(layer_MapCollectiongprkOneInchSeventhSeries_5);
-        map.addLayer(layer_MapCollectiongprkOneInchSeventhSeries_5);
-        function pop_MapCollectionOneInchPopularEditionScotland_6(feature, layer) {
+        bounds_group.addLayer(layer_MapCollectiongprkOneInchSeventhSeries_3);
+        map.addLayer(layer_MapCollectiongprkOneInchSeventhSeries_3);
+        function pop_MapCollectionOneInchPopularEditionScotland_4(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -1431,15 +1079,15 @@
 			});
 			layer.bindPopup(content, { maxHeight: 400 });
         }
-        function style_MapCollectionOneInchPopularEditionScotland_6_0(feature) {
+        function style_MapCollectionOneInchPopularEditionScotland_4_0(feature) {
             var context = {
                 feature: feature,
                 variables: {}
             };
             // Start of if blocks and style check logic
-            if (exp_MapCollectionOneInchPopularEditionScotland_6rule0_eval_expression(context)) {
+            if (exp_MapCollectionOneInchPopularEditionScotland_4rule0_eval_expression(context)) {
                   return {
-                pane: 'pane_MapCollectionOneInchPopularEditionScotland_6',
+                pane: 'pane_MapCollectionOneInchPopularEditionScotland_4',
                 opacity: 1,
                 color: 'rgba(255,0,0,0.6)',
                 dashArray: '',
@@ -1452,9 +1100,9 @@
                 interactive: true,
             };
                 }
-                else if (exp_MapCollectionOneInchPopularEditionScotland_6rule1_eval_expression(context)) {
+                else if (exp_MapCollectionOneInchPopularEditionScotland_4rule1_eval_expression(context)) {
                   return {
-                pane: 'pane_MapCollectionOneInchPopularEditionScotland_6',
+                pane: 'pane_MapCollectionOneInchPopularEditionScotland_4',
                 stroke: false, 
                 fillOpacity: 0,
                 interactive: true,
@@ -1464,21 +1112,1481 @@
                 return {fill: false, stroke: false};
             }
         }
-        map.createPane('pane_MapCollectionOneInchPopularEditionScotland_6');
-        map.getPane('pane_MapCollectionOneInchPopularEditionScotland_6').style.zIndex = 406;
-        map.getPane('pane_MapCollectionOneInchPopularEditionScotland_6').style['mix-blend-mode'] = 'normal';
-        var layer_MapCollectionOneInchPopularEditionScotland_6 = new L.geoJson(json_MapCollectionOneInchPopularEditionScotland_6, {
+        map.createPane('pane_MapCollectionOneInchPopularEditionScotland_4');
+        map.getPane('pane_MapCollectionOneInchPopularEditionScotland_4').style.zIndex = 404;
+        map.getPane('pane_MapCollectionOneInchPopularEditionScotland_4').style['mix-blend-mode'] = 'normal';
+        var layer_MapCollectionOneInchPopularEditionScotland_4 = new L.geoJson(json_MapCollectionOneInchPopularEditionScotland_4, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_MapCollectionOneInchPopularEditionScotland_6',
-            layerName: 'layer_MapCollectionOneInchPopularEditionScotland_6',
-            pane: 'pane_MapCollectionOneInchPopularEditionScotland_6',
-            onEachFeature: pop_MapCollectionOneInchPopularEditionScotland_6,
-            style: style_MapCollectionOneInchPopularEditionScotland_6_0,
+            dataVar: 'json_MapCollectionOneInchPopularEditionScotland_4',
+            layerName: 'layer_MapCollectionOneInchPopularEditionScotland_4',
+            pane: 'pane_MapCollectionOneInchPopularEditionScotland_4',
+            onEachFeature: pop_MapCollectionOneInchPopularEditionScotland_4,
+            style: style_MapCollectionOneInchPopularEditionScotland_4_0,
         });
-        bounds_group.addLayer(layer_MapCollectionOneInchPopularEditionScotland_6);
-        map.addLayer(layer_MapCollectionOneInchPopularEditionScotland_6);
+        bounds_group.addLayer(layer_MapCollectionOneInchPopularEditionScotland_4);
+        map.addLayer(layer_MapCollectionOneInchPopularEditionScotland_4);
+        function pop_HalfInch_5(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheetNo'] !== null ? autolinker.link(String(feature.properties['SheetNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_HalfInch_5_0() {
+            return {
+                pane: 'pane_HalfInch_5',
+                opacity: 1,
+                color: 'rgba(35,35,35,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(35,35,35,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_HalfInch_5');
+        map.getPane('pane_HalfInch_5').style.zIndex = 405;
+        map.getPane('pane_HalfInch_5').style['mix-blend-mode'] = 'normal';
+        var layer_HalfInch_5 = new L.geoJson(json_HalfInch_5, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_HalfInch_5',
+            layerName: 'layer_HalfInch_5',
+            pane: 'pane_HalfInch_5',
+            onEachFeature: pop_HalfInch_5,
+            style: style_HalfInch_5_0,
+        });
+        bounds_group.addLayer(layer_HalfInch_5);
+        map.addLayer(layer_HalfInch_5);
+        function pop_Routemaster_6(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheetNo'] !== null ? autolinker.link(String(feature.properties['SheetNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Routemaster_6_0() {
+            return {
+                pane: 'pane_Routemaster_6',
+                opacity: 1,
+                color: 'rgba(32,173,238,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(32,173,238,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Routemaster_6');
+        map.getPane('pane_Routemaster_6').style.zIndex = 406;
+        map.getPane('pane_Routemaster_6').style['mix-blend-mode'] = 'normal';
+        var layer_Routemaster_6 = new L.geoJson(json_Routemaster_6, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Routemaster_6',
+            layerName: 'layer_Routemaster_6',
+            pane: 'pane_Routemaster_6',
+            onEachFeature: pop_Routemaster_6,
+            style: style_Routemaster_6_0,
+        });
+        bounds_group.addLayer(layer_Routemaster_6);
+        map.addLayer(layer_Routemaster_6);
+        function pop_Tour_7(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheetNo'] !== null ? autolinker.link(String(feature.properties['SheetNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Tour_7_0() {
+            return {
+                pane: 'pane_Tour_7',
+                opacity: 1,
+                color: 'rgba(25,135,185,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(25,135,185,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Tour_7');
+        map.getPane('pane_Tour_7').style.zIndex = 407;
+        map.getPane('pane_Tour_7').style['mix-blend-mode'] = 'normal';
+        var layer_Tour_7 = new L.geoJson(json_Tour_7, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Tour_7',
+            layerName: 'layer_Tour_7',
+            pane: 'pane_Tour_7',
+            onEachFeature: pop_Tour_7,
+            style: style_Tour_7_0,
+        });
+        bounds_group.addLayer(layer_Tour_7);
+        map.addLayer(layer_Tour_7);
+        function pop_Travelmaster_8(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheetNo'] !== null ? autolinker.link(String(feature.properties['SheetNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Travelmaster_8_0() {
+            return {
+                pane: 'pane_Travelmaster_8',
+                opacity: 1,
+                color: 'rgba(25,190,185,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(25,190,185,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Travelmaster_8');
+        map.getPane('pane_Travelmaster_8').style.zIndex = 408;
+        map.getPane('pane_Travelmaster_8').style['mix-blend-mode'] = 'normal';
+        var layer_Travelmaster_8 = new L.geoJson(json_Travelmaster_8, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Travelmaster_8',
+            layerName: 'layer_Travelmaster_8',
+            pane: 'pane_Travelmaster_8',
+            onEachFeature: pop_Travelmaster_8,
+            style: style_Travelmaster_8_0,
+        });
+        bounds_group.addLayer(layer_Travelmaster_8);
+        map.addLayer(layer_Travelmaster_8);
+        function pop_Explorer_9(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Explorer_9_0() {
+            return {
+                pane: 'pane_Explorer_9',
+                opacity: 1,
+                color: 'rgba(247,146,11,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(247,146,11,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Explorer_9');
+        map.getPane('pane_Explorer_9').style.zIndex = 409;
+        map.getPane('pane_Explorer_9').style['mix-blend-mode'] = 'normal';
+        var layer_Explorer_9 = new L.geoJson(json_Explorer_9, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Explorer_9',
+            layerName: 'layer_Explorer_9',
+            pane: 'pane_Explorer_9',
+            onEachFeature: pop_Explorer_9,
+            style: style_Explorer_9_0,
+        });
+        bounds_group.addLayer(layer_Explorer_9);
+        map.addLayer(layer_Explorer_9);
+        function pop_QuarterInchMapofGreatBritain_10(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_QuarterInchMapofGreatBritain_10_0() {
+            return {
+                pane: 'pane_QuarterInchMapofGreatBritain_10',
+                opacity: 1,
+                color: 'rgba(31,51,165,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(31,51,165,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_QuarterInchMapofGreatBritain_10');
+        map.getPane('pane_QuarterInchMapofGreatBritain_10').style.zIndex = 410;
+        map.getPane('pane_QuarterInchMapofGreatBritain_10').style['mix-blend-mode'] = 'normal';
+        var layer_QuarterInchMapofGreatBritain_10 = new L.geoJson(json_QuarterInchMapofGreatBritain_10, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_QuarterInchMapofGreatBritain_10',
+            layerName: 'layer_QuarterInchMapofGreatBritain_10',
+            pane: 'pane_QuarterInchMapofGreatBritain_10',
+            onEachFeature: pop_QuarterInchMapofGreatBritain_10,
+            style: style_QuarterInchMapofGreatBritain_10_0,
+        });
+        bounds_group.addLayer(layer_QuarterInchMapofGreatBritain_10);
+        map.addLayer(layer_QuarterInchMapofGreatBritain_10);
+        function pop_125000_Provisional_Edition_11(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_125000_Provisional_Edition_11_0() {
+            return {
+                pane: 'pane_125000_Provisional_Edition_11',
+                opacity: 1,
+                color: 'rgba(31,51,165,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(31,51,165,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_125000_Provisional_Edition_11');
+        map.getPane('pane_125000_Provisional_Edition_11').style.zIndex = 411;
+        map.getPane('pane_125000_Provisional_Edition_11').style['mix-blend-mode'] = 'normal';
+        var layer_125000_Provisional_Edition_11 = new L.geoJson(json_125000_Provisional_Edition_11, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_125000_Provisional_Edition_11',
+            layerName: 'layer_125000_Provisional_Edition_11',
+            pane: 'pane_125000_Provisional_Edition_11',
+            onEachFeature: pop_125000_Provisional_Edition_11,
+            style: style_125000_Provisional_Edition_11_0,
+        });
+        bounds_group.addLayer(layer_125000_Provisional_Edition_11);
+        map.addLayer(layer_125000_Provisional_Edition_11);
+        function pop_Fifth_Relief_Edition_12(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Fifth_Relief_Edition_12_0() {
+            return {
+                pane: 'pane_Fifth_Relief_Edition_12',
+                opacity: 1,
+                color: 'rgba(226,80,102,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(226,80,102,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Fifth_Relief_Edition_12');
+        map.getPane('pane_Fifth_Relief_Edition_12').style.zIndex = 412;
+        map.getPane('pane_Fifth_Relief_Edition_12').style['mix-blend-mode'] = 'normal';
+        var layer_Fifth_Relief_Edition_12 = new L.geoJson(json_Fifth_Relief_Edition_12, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Fifth_Relief_Edition_12',
+            layerName: 'layer_Fifth_Relief_Edition_12',
+            pane: 'pane_Fifth_Relief_Edition_12',
+            onEachFeature: pop_Fifth_Relief_Edition_12,
+            style: style_Fifth_Relief_Edition_12_0,
+        });
+        bounds_group.addLayer(layer_Fifth_Relief_Edition_12);
+        map.addLayer(layer_Fifth_Relief_Edition_12);
+        function pop_Extraordinary_Map_Popular_Edition_13(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Extraordinary_Map_Popular_Edition_13_0() {
+            return {
+                pane: 'pane_Extraordinary_Map_Popular_Edition_13',
+                opacity: 1,
+                color: 'rgba(255,0,0,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(255,0,0,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Extraordinary_Map_Popular_Edition_13');
+        map.getPane('pane_Extraordinary_Map_Popular_Edition_13').style.zIndex = 413;
+        map.getPane('pane_Extraordinary_Map_Popular_Edition_13').style['mix-blend-mode'] = 'normal';
+        var layer_Extraordinary_Map_Popular_Edition_13 = new L.geoJson(json_Extraordinary_Map_Popular_Edition_13, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Extraordinary_Map_Popular_Edition_13',
+            layerName: 'layer_Extraordinary_Map_Popular_Edition_13',
+            pane: 'pane_Extraordinary_Map_Popular_Edition_13',
+            onEachFeature: pop_Extraordinary_Map_Popular_Edition_13,
+            style: style_Extraordinary_Map_Popular_Edition_13_0,
+        });
+        bounds_group.addLayer(layer_Extraordinary_Map_Popular_Edition_13);
+        map.addLayer(layer_Extraordinary_Map_Popular_Edition_13);
+        function pop_SpecialSheetsTouristMaps_14(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheeNo'] !== null ? autolinker.link(String(feature.properties['SheeNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_SpecialSheetsTouristMaps_14_0() {
+            return {
+                pane: 'pane_SpecialSheetsTouristMaps_14',
+                opacity: 1,
+                color: 'rgba(35,35,35,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(35,35,35,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_SpecialSheetsTouristMaps_14');
+        map.getPane('pane_SpecialSheetsTouristMaps_14').style.zIndex = 414;
+        map.getPane('pane_SpecialSheetsTouristMaps_14').style['mix-blend-mode'] = 'normal';
+        var layer_SpecialSheetsTouristMaps_14 = new L.geoJson(json_SpecialSheetsTouristMaps_14, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_SpecialSheetsTouristMaps_14',
+            layerName: 'layer_SpecialSheetsTouristMaps_14',
+            pane: 'pane_SpecialSheetsTouristMaps_14',
+            onEachFeature: pop_SpecialSheetsTouristMaps_14,
+            style: style_SpecialSheetsTouristMaps_14_0,
+        });
+        bounds_group.addLayer(layer_SpecialSheetsTouristMaps_14);
+        map.addLayer(layer_SpecialSheetsTouristMaps_14);
+        function pop_MapCollectionppkgLandranger_15(feature, layer) {
+            var popupContent = '<table>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+        function style_MapCollectionppkgLandranger_15_0(feature) {
+            var context = {
+                feature: feature,
+                variables: {}
+            };
+            // Start of if blocks and style check logic
+            if (exp_MapCollectionppkgLandranger_15rule0_eval_expression(context)) {
+                  return {
+                pane: 'pane_MapCollectionppkgLandranger_15',
+                opacity: 1,
+                color: 'rgba(209,0,116,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(209,0,116,0.30196078431372547)',
+                interactive: true,
+            };
+                }
+                else if (exp_MapCollectionppkgLandranger_15rule1_eval_expression(context)) {
+                  return {
+                pane: 'pane_MapCollectionppkgLandranger_15',
+                opacity: 1,
+                color: 'rgba(35,35,35,0.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(155,155,155,0.0)',
+                interactive: true,
+            };
+                }
+            else {
+                return {fill: false, stroke: false};
+            }
+        }
+        map.createPane('pane_MapCollectionppkgLandranger_15');
+        map.getPane('pane_MapCollectionppkgLandranger_15').style.zIndex = 415;
+        map.getPane('pane_MapCollectionppkgLandranger_15').style['mix-blend-mode'] = 'normal';
+        var layer_MapCollectionppkgLandranger_15 = new L.geoJson(json_MapCollectionppkgLandranger_15, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_MapCollectionppkgLandranger_15',
+            layerName: 'layer_MapCollectionppkgLandranger_15',
+            pane: 'pane_MapCollectionppkgLandranger_15',
+            onEachFeature: pop_MapCollectionppkgLandranger_15,
+            style: style_MapCollectionppkgLandranger_15_0,
+        });
+        bounds_group.addLayer(layer_MapCollectionppkgLandranger_15);
+        map.addLayer(layer_MapCollectionppkgLandranger_15);
+        function pop_MapCollectionProvisional_16(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['id'] !== null ? autolinker.link(String(feature.properties['id']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['description'] !== null ? autolinker.link(String(feature.properties['description']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['timestamp'] !== null ? autolinker.link(String(feature.properties['timestamp']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['begin'] !== null ? autolinker.link(String(feature.properties['begin']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['end'] !== null ? autolinker.link(String(feature.properties['end']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['altitudeMode'] !== null ? autolinker.link(String(feature.properties['altitudeMode']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['tessellate'] !== null ? autolinker.link(String(feature.properties['tessellate']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['extrude'] !== null ? autolinker.link(String(feature.properties['extrude']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['visibility'] !== null ? autolinker.link(String(feature.properties['visibility']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['drawOrder'] !== null ? autolinker.link(String(feature.properties['drawOrder']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['icon'] !== null ? autolinker.link(String(feature.properties['icon']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Issuer'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Issuer']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Series'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Series']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Format'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Format']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Medium'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Medium']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Scale'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Scale']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Year'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Year']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Edition'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Edition']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Title'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Purchase Location'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Purchase Location']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Purchase Date'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Purchase Date']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Purchase Price'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Purchase Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Marked Price'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Marked Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_ISBN'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_ISBN']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - ProvisionalCollection_Notes'] !== null ? autolinker.link(String(feature.properties['Maps - ProvisionalCollection_Notes']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+        function style_MapCollectionProvisional_16_0(feature) {
+            var context = {
+                feature: feature,
+                variables: {}
+            };
+            // Start of if blocks and style check logic
+            if (exp_MapCollectionProvisional_16rule0_eval_expression(context)) {
+                  return {
+                pane: 'pane_MapCollectionProvisional_16',
+                opacity: 1,
+                color: 'rgba(12,161,27,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(12,161,27,0.30196078431372547)',
+                interactive: true,
+            };
+                }
+                else if (exp_MapCollectionProvisional_16rule1_eval_expression(context)) {
+                  return {
+                pane: 'pane_MapCollectionProvisional_16',
+                stroke: false, 
+                fillOpacity: 0,
+                interactive: true,
+            };
+                }
+            else {
+                return {fill: false, stroke: false};
+            }
+        }
+        map.createPane('pane_MapCollectionProvisional_16');
+        map.getPane('pane_MapCollectionProvisional_16').style.zIndex = 416;
+        map.getPane('pane_MapCollectionProvisional_16').style['mix-blend-mode'] = 'normal';
+        var layer_MapCollectionProvisional_16 = new L.geoJson(json_MapCollectionProvisional_16, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_MapCollectionProvisional_16',
+            layerName: 'layer_MapCollectionProvisional_16',
+            pane: 'pane_MapCollectionProvisional_16',
+            onEachFeature: pop_MapCollectionProvisional_16,
+            style: style_MapCollectionProvisional_16_0,
+        });
+        bounds_group.addLayer(layer_MapCollectionProvisional_16);
+        map.addLayer(layer_MapCollectionProvisional_16);
+        function pop_Touring_17(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheetNo'] !== null ? autolinker.link(String(feature.properties['SheetNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Touring_17_0() {
+            return {
+                pane: 'pane_Touring_17',
+                opacity: 1,
+                color: 'rgba(213,13,33,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(213,13,33,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Touring_17');
+        map.getPane('pane_Touring_17').style.zIndex = 417;
+        map.getPane('pane_Touring_17').style['mix-blend-mode'] = 'normal';
+        var layer_Touring_17 = new L.geoJson(json_Touring_17, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Touring_17',
+            layerName: 'layer_Touring_17',
+            pane: 'pane_Touring_17',
+            onEachFeature: pop_Touring_17,
+            style: style_Touring_17_0,
+        });
+        bounds_group.addLayer(layer_Touring_17);
+        map.addLayer(layer_Touring_17);
+        function pop_Outdoor_Leisure_19721983_18(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Outdoor_Leisure_19721983_18_0() {
+            return {
+                pane: 'pane_Outdoor_Leisure_19721983_18',
+                opacity: 1,
+                color: 'rgba(203,116,18,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(203,116,18,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Outdoor_Leisure_19721983_18');
+        map.getPane('pane_Outdoor_Leisure_19721983_18').style.zIndex = 418;
+        map.getPane('pane_Outdoor_Leisure_19721983_18').style['mix-blend-mode'] = 'normal';
+        var layer_Outdoor_Leisure_19721983_18 = new L.geoJson(json_Outdoor_Leisure_19721983_18, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Outdoor_Leisure_19721983_18',
+            layerName: 'layer_Outdoor_Leisure_19721983_18',
+            pane: 'pane_Outdoor_Leisure_19721983_18',
+            onEachFeature: pop_Outdoor_Leisure_19721983_18,
+            style: style_Outdoor_Leisure_19721983_18_0,
+        });
+        bounds_group.addLayer(layer_Outdoor_Leisure_19721983_18);
+        map.addLayer(layer_Outdoor_Leisure_19721983_18);
+        function pop_Outdoor_Leisure_19841991_19(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Outdoor_Leisure_19841991_19_0() {
+            return {
+                pane: 'pane_Outdoor_Leisure_19841991_19',
+                opacity: 1,
+                color: 'rgba(221,205,26,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(221,205,26,0.5019607843137255)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Outdoor_Leisure_19841991_19');
+        map.getPane('pane_Outdoor_Leisure_19841991_19').style.zIndex = 419;
+        map.getPane('pane_Outdoor_Leisure_19841991_19').style['mix-blend-mode'] = 'normal';
+        var layer_Outdoor_Leisure_19841991_19 = new L.geoJson(json_Outdoor_Leisure_19841991_19, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Outdoor_Leisure_19841991_19',
+            layerName: 'layer_Outdoor_Leisure_19841991_19',
+            pane: 'pane_Outdoor_Leisure_19841991_19',
+            onEachFeature: pop_Outdoor_Leisure_19841991_19,
+            style: style_Outdoor_Leisure_19841991_19_0,
+        });
+        bounds_group.addLayer(layer_Outdoor_Leisure_19841991_19);
+        map.addLayer(layer_Outdoor_Leisure_19841991_19);
+        function pop_Outdoor_Leisure_19921998_20(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Outdoor_Leisure_19921998_20_0() {
+            return {
+                pane: 'pane_Outdoor_Leisure_19921998_20',
+                opacity: 1,
+                color: 'rgba(239,222,27,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(239,222,27,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Outdoor_Leisure_19921998_20');
+        map.getPane('pane_Outdoor_Leisure_19921998_20').style.zIndex = 420;
+        map.getPane('pane_Outdoor_Leisure_19921998_20').style['mix-blend-mode'] = 'normal';
+        var layer_Outdoor_Leisure_19921998_20 = new L.geoJson(json_Outdoor_Leisure_19921998_20, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Outdoor_Leisure_19921998_20',
+            layerName: 'layer_Outdoor_Leisure_19921998_20',
+            pane: 'pane_Outdoor_Leisure_19921998_20',
+            onEachFeature: pop_Outdoor_Leisure_19921998_20,
+            style: style_Outdoor_Leisure_19921998_20_0,
+        });
+        bounds_group.addLayer(layer_Outdoor_Leisure_19921998_20);
+        map.addLayer(layer_Outdoor_Leisure_19921998_20);
+        function pop_Archeological_Historical_21(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Archeological_Historical_21_0() {
+            return {
+                pane: 'pane_Archeological_Historical_21',
+                opacity: 1,
+                color: 'rgba(70,131,16,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(70,131,16,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Archeological_Historical_21');
+        map.getPane('pane_Archeological_Historical_21').style.zIndex = 421;
+        map.getPane('pane_Archeological_Historical_21').style['mix-blend-mode'] = 'normal';
+        var layer_Archeological_Historical_21 = new L.geoJson(json_Archeological_Historical_21, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Archeological_Historical_21',
+            layerName: 'layer_Archeological_Historical_21',
+            pane: 'pane_Archeological_Historical_21',
+            onEachFeature: pop_Archeological_Historical_21,
+            style: style_Archeological_Historical_21_0,
+        });
+        bounds_group.addLayer(layer_Archeological_Historical_21);
+        map.addLayer(layer_Archeological_Historical_21);
+        function pop_Pathfinder_22(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheetNo'] !== null ? autolinker.link(String(feature.properties['SheetNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Pathfinder_22_0() {
+            return {
+                pane: 'pane_Pathfinder_22',
+                opacity: 1,
+                color: 'rgba(20,188,64,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(20,188,64,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Pathfinder_22');
+        map.getPane('pane_Pathfinder_22').style.zIndex = 422;
+        map.getPane('pane_Pathfinder_22').style['mix-blend-mode'] = 'normal';
+        var layer_Pathfinder_22 = new L.geoJson(json_Pathfinder_22, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Pathfinder_22',
+            layerName: 'layer_Pathfinder_22',
+            pane: 'pane_Pathfinder_22',
+            onEachFeature: pop_Pathfinder_22,
+            style: style_Pathfinder_22_0,
+        });
+        bounds_group.addLayer(layer_Pathfinder_22);
+        map.addLayer(layer_Pathfinder_22);
+        function pop_RoadMap_23(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['SheetNo'] !== null ? autolinker.link(String(feature.properties['SheetNo']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_RoadMap_23_0() {
+            return {
+                pane: 'pane_RoadMap_23',
+                opacity: 1,
+                color: 'rgba(245,13,52,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(245,13,52,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_RoadMap_23');
+        map.getPane('pane_RoadMap_23').style.zIndex = 423;
+        map.getPane('pane_RoadMap_23').style['mix-blend-mode'] = 'normal';
+        var layer_RoadMap_23 = new L.geoJson(json_RoadMap_23, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_RoadMap_23',
+            layerName: 'layer_RoadMap_23',
+            pane: 'pane_RoadMap_23',
+            onEachFeature: pop_RoadMap_23,
+            style: style_RoadMap_23_0,
+        });
+        bounds_group.addLayer(layer_RoadMap_23);
+        map.addLayer(layer_RoadMap_23);
+        function pop_MapCollectionOSI_Discovery_24(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['id'] !== null ? autolinker.link(String(feature.properties['id']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Name'] !== null ? autolinker.link(String(feature.properties['Name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['description'] !== null ? autolinker.link(String(feature.properties['description']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['timestamp'] !== null ? autolinker.link(String(feature.properties['timestamp']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['begin'] !== null ? autolinker.link(String(feature.properties['begin']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['end'] !== null ? autolinker.link(String(feature.properties['end']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['altitudeMode'] !== null ? autolinker.link(String(feature.properties['altitudeMode']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['tessellate'] !== null ? autolinker.link(String(feature.properties['tessellate']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['extrude'] !== null ? autolinker.link(String(feature.properties['extrude']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['visibility'] !== null ? autolinker.link(String(feature.properties['visibility']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['drawOrder'] !== null ? autolinker.link(String(feature.properties['drawOrder']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['icon'] !== null ? autolinker.link(String(feature.properties['icon']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Issuer'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Issuer']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Series'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Series']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Format'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Format']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Medium'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Medium']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Scale'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Scale']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Year'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Year']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Edition'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Edition']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Title'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Purchase Location'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Purchase Location']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Purchase Date'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Purchase Date']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Purchase Price'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Purchase Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Marked Price'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Marked Price']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_ISBN'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_ISBN']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Maps - OSIDiscoveryCollection_Notes'] !== null ? autolinker.link(String(feature.properties['Maps - OSIDiscoveryCollection_Notes']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+        function style_MapCollectionOSI_Discovery_24_0(feature) {
+            var context = {
+                feature: feature,
+                variables: {}
+            };
+            // Start of if blocks and style check logic
+            if (exp_MapCollectionOSI_Discovery_24rule0_eval_expression(context)) {
+                  return {
+                pane: 'pane_MapCollectionOSI_Discovery_24',
+                opacity: 1,
+                color: 'rgba(15,8,213,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(15,8,213,0.30196078431372547)',
+                interactive: true,
+            };
+                }
+                else if (exp_MapCollectionOSI_Discovery_24rule1_eval_expression(context)) {
+                  return {
+                pane: 'pane_MapCollectionOSI_Discovery_24',
+                stroke: false, 
+                fillOpacity: 0,
+                interactive: true,
+            };
+                }
+            else {
+                return {fill: false, stroke: false};
+            }
+        }
+        map.createPane('pane_MapCollectionOSI_Discovery_24');
+        map.getPane('pane_MapCollectionOSI_Discovery_24').style.zIndex = 424;
+        map.getPane('pane_MapCollectionOSI_Discovery_24').style['mix-blend-mode'] = 'normal';
+        var layer_MapCollectionOSI_Discovery_24 = new L.geoJson(json_MapCollectionOSI_Discovery_24, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_MapCollectionOSI_Discovery_24',
+            layerName: 'layer_MapCollectionOSI_Discovery_24',
+            pane: 'pane_MapCollectionOSI_Discovery_24',
+            onEachFeature: pop_MapCollectionOSI_Discovery_24,
+            style: style_MapCollectionOSI_Discovery_24_0,
+        });
+        bounds_group.addLayer(layer_MapCollectionOSI_Discovery_24);
+        map.addLayer(layer_MapCollectionOSI_Discovery_24);
+        function pop_OSI_Holiday_25(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_OSI_Holiday_25_0() {
+            return {
+                pane: 'pane_OSI_Holiday_25',
+                opacity: 1,
+                color: 'rgba(255,128,23,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(255,128,23,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_OSI_Holiday_25');
+        map.getPane('pane_OSI_Holiday_25').style.zIndex = 425;
+        map.getPane('pane_OSI_Holiday_25').style['mix-blend-mode'] = 'normal';
+        var layer_OSI_Holiday_25 = new L.geoJson(json_OSI_Holiday_25, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_OSI_Holiday_25',
+            layerName: 'layer_OSI_Holiday_25',
+            pane: 'pane_OSI_Holiday_25',
+            onEachFeature: pop_OSI_Holiday_25,
+            style: style_OSI_Holiday_25_0,
+        });
+        bounds_group.addLayer(layer_OSI_Holiday_25);
+        map.addLayer(layer_OSI_Holiday_25);
+        function pop_WalesTouristMap_26(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_WalesTouristMap_26_0() {
+            return {
+                pane: 'pane_WalesTouristMap_26',
+                opacity: 1,
+                color: 'rgba(54,107,32,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(54,107,32,0.2)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_WalesTouristMap_26');
+        map.getPane('pane_WalesTouristMap_26').style.zIndex = 426;
+        map.getPane('pane_WalesTouristMap_26').style['mix-blend-mode'] = 'normal';
+        var layer_WalesTouristMap_26 = new L.geoJson(json_WalesTouristMap_26, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_WalesTouristMap_26',
+            layerName: 'layer_WalesTouristMap_26',
+            pane: 'pane_WalesTouristMap_26',
+            onEachFeature: pop_WalesTouristMap_26,
+            style: style_WalesTouristMap_26_0,
+        });
+        bounds_group.addLayer(layer_WalesTouristMap_26);
+        map.addLayer(layer_WalesTouristMap_26);
+        function pop_Great_Treks_27(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Great_Treks_27_0() {
+            return {
+                pane: 'pane_Great_Treks_27',
+                opacity: 1,
+                color: 'rgba(244,209,49,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(226,164,51,0.5019607843137255)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Great_Treks_27');
+        map.getPane('pane_Great_Treks_27').style.zIndex = 427;
+        map.getPane('pane_Great_Treks_27').style['mix-blend-mode'] = 'normal';
+        var layer_Great_Treks_27 = new L.geoJson(json_Great_Treks_27, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Great_Treks_27',
+            layerName: 'layer_Great_Treks_27',
+            pane: 'pane_Great_Treks_27',
+            onEachFeature: pop_Great_Treks_27,
+            style: style_Great_Treks_27_0,
+        });
+        bounds_group.addLayer(layer_Great_Treks_27);
+        map.addLayer(layer_Great_Treks_27);
+        function pop_Trail_Map_28(feature, layer) {
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Sheet No'] !== null ? autolinker.link(String(feature.properties['Sheet No']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Title'] !== null ? autolinker.link(String(feature.properties['Title']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Owned'] !== null ? autolinker.link(String(feature.properties['Owned']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Trail_Map_28_0() {
+            return {
+                pane: 'pane_Trail_Map_28',
+                opacity: 1,
+                color: 'rgba(164,68,218,0.6)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(164,68,218,0.30196078431372547)',
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Trail_Map_28');
+        map.getPane('pane_Trail_Map_28').style.zIndex = 428;
+        map.getPane('pane_Trail_Map_28').style['mix-blend-mode'] = 'normal';
+        var layer_Trail_Map_28 = new L.geoJson(json_Trail_Map_28, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Trail_Map_28',
+            layerName: 'layer_Trail_Map_28',
+            pane: 'pane_Trail_Map_28',
+            onEachFeature: pop_Trail_Map_28,
+            style: style_Trail_Map_28_0,
+        });
+        bounds_group.addLayer(layer_Trail_Map_28);
+        map.addLayer(layer_Trail_Map_28);
+        var overlaysTree = [
+        {label: '<b>Harvey</b>', collapsed: true, selectAllCheckbox: true, children: [
+            {label: '<img src="legend/Trail_Map_28.png" /> Trail_Map', layer: layer_Trail_Map_28},]},
+        {label: '<b>National_Geographic</b>', collapsed: true, selectAllCheckbox: true, children: [
+            {label: '<img src="legend/Great_Treks_27.png" /> Great_Treks', layer: layer_Great_Treks_27},]},
+        {label: '<b>Bwrdd Croeso Cymru, Wales Tourist Board</b>', collapsed: true, selectAllCheckbox: true, children: [
+            {label: '<img src="legend/WalesTouristMap_26.png" /> Wales Tourist Map', layer: layer_WalesTouristMap_26},]},
+        {label: '<b>Ordnance_Survey_Ireland</b>', collapsed: true, selectAllCheckbox: true, children: [
+            {label: '<img src="legend/OSI_Holiday_25.png" /> OSI_Holiday', layer: layer_OSI_Holiday_25},
+            {label: 'MapCollection — OSI_Discovery<br /><table><tr><td style="text-align: center;"><img src="legend/MapCollectionOSI_Discovery_24_Owned0.png" /></td><td>Owned</td></tr><tr><td style="text-align: center;"><img src="legend/MapCollectionOSI_Discovery_24_Missing1.png" /></td><td>Missing</td></tr></table>', layer: layer_MapCollectionOSI_Discovery_24},
+            {label: '<img src="legend/RoadMap_23.png" /> Road Map', layer: layer_RoadMap_23},]},
+        {label: '<b>Ordnance_Survey</b>',  selectAllCheckbox: true, children: [
+            {label: '<img src="legend/Pathfinder_22.png" /> Pathfinder', layer: layer_Pathfinder_22},
+            {label: '<img src="legend/Archeological_Historical_21.png" /> Archeological_Historical', layer: layer_Archeological_Historical_21},
+            {label: '<img src="legend/Outdoor_Leisure_19921998_20.png" /> Outdoor_Leisure_1992-1998', layer: layer_Outdoor_Leisure_19921998_20},
+            {label: '<img src="legend/Outdoor_Leisure_19841991_19.png" /> Outdoor_Leisure_1984-1991', layer: layer_Outdoor_Leisure_19841991_19},
+            {label: '<img src="legend/Outdoor_Leisure_19721983_18.png" /> Outdoor_Leisure_1972-1983', layer: layer_Outdoor_Leisure_19721983_18},
+            {label: '<img src="legend/Touring_17.png" /> Touring', layer: layer_Touring_17},
+            {label: 'MapCollection — Provisional<br /><table><tr><td style="text-align: center;"><img src="legend/MapCollectionProvisional_16_Owned0.png" /></td><td>Owned</td></tr><tr><td style="text-align: center;"><img src="legend/MapCollectionProvisional_16_Missing1.png" /></td><td>Missing</td></tr></table>', layer: layer_MapCollectionProvisional_16},
+            {label: 'MapCollection.ppkg — Landranger<br /><table><tr><td style="text-align: center;"><img src="legend/MapCollectionppkgLandranger_15_Owned0.png" /></td><td>Owned</td></tr><tr><td style="text-align: center;"><img src="legend/MapCollectionppkgLandranger_15_Missing1.png" /></td><td>Missing</td></tr></table>', layer: layer_MapCollectionppkgLandranger_15},
+            {label: '<img src="legend/SpecialSheetsTouristMaps_14.png" /> Special Sheets & Tourist Maps', layer: layer_SpecialSheetsTouristMaps_14},
+            {label: '<img src="legend/Extraordinary_Map_Popular_Edition_13.png" /> Extraordinary_Map_Popular_Edition', layer: layer_Extraordinary_Map_Popular_Edition_13},
+            {label: '<img src="legend/Fifth_Relief_Edition_12.png" /> Fifth_Relief_Edition', layer: layer_Fifth_Relief_Edition_12},
+            {label: '<img src="legend/125000_Provisional_Edition_11.png" /> 1:25,000_Provisional_Edition', layer: layer_125000_Provisional_Edition_11},
+            {label: '<img src="legend/QuarterInchMapofGreatBritain_10.png" /> Quarter-Inch Map of Great Britain', layer: layer_QuarterInchMapofGreatBritain_10},
+            {label: '<img src="legend/Explorer_9.png" /> Explorer', layer: layer_Explorer_9},
+            {label: '<img src="legend/Travelmaster_8.png" /> Travelmaster', layer: layer_Travelmaster_8},
+            {label: '<img src="legend/Tour_7.png" /> Tour', layer: layer_Tour_7},
+            {label: '<img src="legend/Routemaster_6.png" /> Routemaster', layer: layer_Routemaster_6},
+            {label: '<img src="legend/HalfInch_5.png" /> Half-Inch', layer: layer_HalfInch_5},
+            {label: 'MapCollection — One Inch Popular Edition Scotland<br /><table><tr><td style="text-align: center;"><img src="legend/MapCollectionOneInchPopularEditionScotland_4_Owned0.png" /></td><td>Owned</td></tr><tr><td style="text-align: center;"><img src="legend/MapCollectionOneInchPopularEditionScotland_4_Missing1.png" /></td><td>Missing</td></tr></table>', layer: layer_MapCollectionOneInchPopularEditionScotland_4},
+            {label: 'MapCollection.gprk — One Inch Seventh Series<br /><table><tr><td style="text-align: center;"><img src="legend/MapCollectiongprkOneInchSeventhSeries_3_Owned0.png" /></td><td>Owned</td></tr><tr><td style="text-align: center;"><img src="legend/MapCollectiongprkOneInchSeventhSeries_3_Missing1.png" /></td><td>Missing</td></tr></table>', layer: layer_MapCollectiongprkOneInchSeventhSeries_3},
+            {label: 'MapCollection — One Inch New Popular Edition<br /><table><tr><td style="text-align: center;"><img src="legend/MapCollectionOneInchNewPopularEdition_2_Owned0.png" /></td><td>Owned</td></tr><tr><td style="text-align: center;"><img src="legend/MapCollectionOneInchNewPopularEdition_2_Missing1.png" /></td><td>Missing</td></tr></table>', layer: layer_MapCollectionOneInchNewPopularEdition_2},]},
+            {label: "OSM Standard", layer: layer_OSMStandard_1},
+            {label: '<img src="legend/ne_10m_admin_0_countries_0.png" /> ne_10m_admin_0_countries', layer: layer_ne_10m_admin_0_countries_0},]
+        var lay = L.control.layers.tree(null, overlaysTree,{
+            //namedToggle: true,
+            //selectorBack: false,
+            //closedSymbol: '&#8862; &#x1f5c0;',
+            //openedSymbol: '&#8863; &#x1f5c1;',
+            //collapseAll: 'Collapse all',
+            //expandAll: 'Expand all',
+            collapsed: true,
+        });
+        lay.addTo(map);
         setBounds();
         </script>
+        <script src="./custom_code/custom.js"></script>
     </body>
 </html>
